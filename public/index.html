@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>任务三：产业密码——社会经济因素怎样推动茶园发展？</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-main">
+        <span class="eyebrow">任务三 · 产业密码 · 卡片配对</span>
+        <h1>社会经济因素怎样推动茶园发展？</h1>
+        <p class="lead">通过材料证据与因素框配对，理解政策、旅游文化、基础设施、交通和市场如何共同推动茶产业从单一种植走向茶旅融合与综合发展。</p>
+        <div class="chips">
+          <span class="chip">政策</span>
+          <span class="chip">旅游文化</span>
+          <span class="chip">基础设施</span>
+          <span class="chip">交通</span>
+          <span class="chip">市场</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-card">
+          <h3>产业发展逻辑</h3>
+          <div class="visual-row">
+            <div class="visual-icon">政</div>
+            <div><b>政策引导</b><br><span class="muted">绿色发展、茶旅融合</span></div>
+          </div>
+          <div class="visual-row">
+            <div class="visual-icon">游</div>
+            <div><b>旅游带动</b><br><span class="muted">游、品、学、尝、住</span></div>
+          </div>
+          <div class="visual-row">
+            <div class="visual-icon">市</div>
+            <div><b>市场认可</b><br><span class="muted">品质提升、消费者认可</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-title">
+        <div>
+          <h2>学生信息</h2>
+          <p class="muted">填写后完成卡片配对，提交即可查看得分、反馈和正确答案。</p>
+        </div>
+        <span class="score-pill">答对1个2分｜满分10分</span>
+      </div>
+      <div class="student-info">
+        <div><label>姓名</label><input id="studentName" placeholder="请输入姓名"></div>
+        <div><label>班级</label><input id="studentClass" placeholder="如：八年1班"></div>
+        <div><label>小组</label><input id="studentGroup" placeholder="如：第2组"></div>
+      </div>
+      <div class="tip">
+        <b>操作说明：</b>把左侧“材料证据卡”拖到右侧对应的“因素框”中。电脑端可拖拽；平板或手机端可先点击证据卡，再点击因素框完成配对。
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-title">
+        <div>
+          <h2>任务三：产业密码</h2>
+          <p class="muted">社会经济因素怎样推动茶园发展？</p>
+        </div>
+        <span class="score-pill">卡片配对</span>
+      </div>
+
+      <div class="matching-layout">
+        <div class="bank">
+          <div class="bank-title">
+            <span>材料证据卡</span>
+            <span class="muted">共 5 张</span>
+          </div>
+          <div id="cardBank"></div>
+        </div>
+
+        <div class="factor-board" id="factorBoard">
+          <div class="factor-box" data-factor="政策">
+            <div class="factor-name">政策</div>
+            <div class="empty-hint">放入对应证据</div>
+          </div>
+          <div class="factor-box" data-factor="旅游文化">
+            <div class="factor-name">旅游文化</div>
+            <div class="empty-hint">放入对应证据</div>
+          </div>
+          <div class="factor-box" data-factor="基础设施">
+            <div class="factor-name">基础设施</div>
+            <div class="empty-hint">放入对应证据</div>
+          </div>
+          <div class="factor-box" data-factor="交通">
+            <div class="factor-name">交通</div>
+            <div class="empty-hint">放入对应证据</div>
+          </div>
+          <div class="factor-box" data-factor="市场">
+            <div class="factor-name">市场</div>
+            <div class="empty-hint">放入对应证据</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn-primary" onclick="submitAnswer()">提交并查看得分</button>
+        <button class="btn-secondary" onclick="autoFill()">一键演示正确配对</button>
+        <button class="btn-warn" onclick="resetTask()">重置</button>
+      </div>
+
+      <div id="result" class="result"></div>
+    </section>
+
+    <div class="footer">CODEX 静态任务程序 · 可直接嵌入原作业网页 · 不需要后端</div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
